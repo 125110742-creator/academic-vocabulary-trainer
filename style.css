@@ -1,0 +1,162 @@
+/* ===== GENERAL PAGE SETUP ===== */
+
+/* Remove default browser spacing and set a clean base font */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+/* ===== MAIN CONTAINER ===== */
+
+/* Centre the quiz on the page and give it a card-like appearance */
+#quiz-container {
+    max-width: 500px;
+    margin: 60px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* ===== HEADING ===== */
+
+h1 {
+    font-size: 1.4em;
+    margin-bottom: 20px;
+    color: #222;
+}
+
+/* ===== WORD DISPLAY ===== */
+
+/* The word being quizzed — large and prominent so the user's eye goes here first */
+#word-display {
+    font-size: 1.8em;
+    color: #1a5276;
+    margin: 20px 0;
+    padding: 10px;
+    border-bottom: 2px solid #ddd;
+}
+
+/* ===== ANSWER BUTTONS ===== */
+
+/* Stack buttons vertically with space between them */
+#options-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+/* Each answer button: full width, padded, with a visible border */
+.option-btn {
+    padding: 12px;
+    font-size: 1em;
+    border: 2px solid #ccc;
+    border-radius: 6px;
+    background-color: #fafafa;
+    cursor: pointer;
+}
+
+/* Subtle highlight when hovering over a button */
+.option-btn:hover {
+    background-color: #eaf2f8;
+    border-color: #1a5276;
+}
+
+/* Correct answer: green background and border */
+.option-btn.correct {
+    background-color: #d5f5e3;
+    border-color: #27ae60;
+    color: #1e8449;
+}
+
+/* Incorrect answer: red background and border */
+.option-btn.incorrect {
+    background-color: #fadbd8;
+    border-color: #e74c3c;
+    color: #c0392b;
+}
+
+/* After answering, disable hover effect on all buttons */
+.option-btn.disabled {
+    cursor: default;
+    opacity: 0.7;
+}
+
+.option-btn.disabled:hover {
+    background-color: #fafafa;
+    border-color: #ccc;
+}
+
+/* Keep the green/red colours even on disabled hover */
+.option-btn.correct:hover {
+    background-color: #d5f5e3;
+    border-color: #27ae60;
+}
+
+.option-btn.incorrect:hover {
+    background-color: #fadbd8;
+    border-color: #e74c3c;
+}
+
+/* ===== FEEDBACK MESSAGE ===== */
+
+/* Empty by default — JavaScript will fill this with "Correct!" or "Incorrect" */
+#feedback {
+    font-size: 1.1em;
+    font-weight: bold;
+    min-height: 24px;
+    margin: 10px 0;
+}
+
+/* ===== SCORE DISPLAY ===== */
+
+#score-display {
+    font-size: 1em;
+    color: #555;
+    margin: 10px 0;
+}
+
+/* ===== NEXT BUTTON ===== */
+
+#next-btn {
+    padding: 10px 30px;
+    font-size: 1em;
+    border: none;
+    border-radius: 6px;
+    background-color: #1a5276;
+    color: #ffffff;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+#next-btn:hover {
+    background-color: #154360;
+}
+
+/* ===== RESULT SECTION ===== */
+
+/* Hidden for now — JavaScript will show this when the quiz ends */
+#result-section {
+    display: none;
+}
+
+/* Restart button matches the style of the Next button */
+#restart-btn {
+    padding: 10px 30px;
+    font-size: 1em;
+    border: none;
+    border-radius: 6px;
+    background-color: #1a5276;
+    color: #ffffff;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+#restart-btn:hover {
+    background-color: #154360;
+}

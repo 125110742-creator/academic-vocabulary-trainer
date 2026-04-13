@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Vocabulary Trainer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <!-- Main container: wraps everything on the page -->
+    <div id="quiz-container">
+
+        <!-- App title -->
+        <h1>Academic Vocabulary Trainer</h1>
+
+        <!-- This section is the active quiz view -->
+        <div id="quiz-section">
+
+            <!-- The current word being quizzed -->
+            <h2 id="word-display">Word goes here</h2>
+
+            <!-- Instruction for the user -->
+            <p>Choose the correct definition:</p>
+
+            <!-- Four answer buttons — one per option -->
+            <div id="options-container">
+                <!-- Buttons are created by JavaScript -->
+            </div>
+
+            <!-- Feedback message: shows "Correct!" or "Incorrect" after clicking -->
+            <p id="feedback"></p>
+
+            <!-- Score display: updates as the user progresses -->
+            <p id="score-display">Score: 0 / 0</p>
+
+            <!-- Next button: moves to the following word -->
+            <button id="next-btn">Next</button>
+
+        </div>
+
+        <!-- This section shows the final result — hidden until the quiz ends -->
+        <div id="result-section">
+            <h2>Quiz Complete!</h2>
+            <p id="final-score">You scored 0 out of 0</p>
+            <button id="restart-btn">Restart</button>
+        </div>
+
+    </div>
+
+    <!-- JavaScript loaded at the end so all HTML elements exist first -->
+    <script src="script.js"></script>
+</body>
+</html>
